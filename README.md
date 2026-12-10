@@ -4,18 +4,18 @@
 
 I'm a Windows desktop developer with a love for **high-fidelity audio and GPU-driven visuals**. My main playground is **C# / .NET** — **WinUI 3, Win2D and ComputeSharp** — with a dash of **Vue** for project websites.
 
-Right now, I'm pouring my free time into [**Original Sound HQ Player**](https://github.com/Johnwikix/original-sound-hq-player), an open-source hi-fi music player for Windows, along with its real-time spectrum engine.
+Right now, I'm pouring my free time into [**Sincerus 溯音**](https://github.com/Johnwikix/Sincerus), an open-source hi-fi music player for Windows, along with its real-time spectrum engine.
 
 ---
 
-### 🚀 Featured Project: Original Sound HQ Player
+### 🚀 Featured Project: Sincerus 溯音
 
 > *A modern, feature-rich hi-fi local music player built with WinUI 3 — supporting DSD, FLAC, WAV, MP3, AAC, M4A, AIFF, OGG, APE, Opus, WV and more.*
 
-[![GitHub stars](https://img.shields.io/github/stars/Johnwikix/original-sound-hq-player?style=social)](https://github.com/Johnwikix/original-sound-hq-player)
-[![GitHub forks](https://img.shields.io/github/forks/Johnwikix/original-sound-hq-player?style=social)](https://github.com/Johnwikix/original-sound-hq-player)
+[![GitHub stars](https://img.shields.io/github/stars/Johnwikix/Sincerus?style=social)](https://github.com/Johnwikix/Sincerus)
+[![GitHub forks](https://img.shields.io/github/forks/Johnwikix/Sincerus?style=social)](https://github.com/Johnwikix/Sincerus)
 
-<a href="https://github.com/Johnwikix/original-sound-hq-player">
+<a href="https://github.com/Johnwikix/Sincerus">
   <img src="https://raw.githubusercontent.com/Johnwikix/original-sound-player-page/main/docs/screenshots/en/playing-lyrics.jpg" width="100%" />
 </a>
 
@@ -31,7 +31,7 @@ Right now, I'm pouring my free time into [**Original Sound HQ Player**](https://
 * **Native & Polished:** A Fluent WinUI 3 experience built on the Windows App SDK.
 
 [![Website](https://img.shields.io/badge/Website-D9232E?style=flat&logo=googlechrome&logoColor=white)](https://johnwikix.github.io/original-sound-player-page/)
-[![View Source](https://img.shields.io/badge/View_Source-181717?style=flat&logo=github&logoColor=white)](https://github.com/Johnwikix/original-sound-hq-player)
+[![View Source](https://img.shields.io/badge/View_Source-181717?style=flat&logo=github&logoColor=white)](https://github.com/Johnwikix/Sincerus)
 
 ---
 
@@ -39,7 +39,7 @@ Right now, I'm pouring my free time into [**Original Sound HQ Player**](https://
 
 | Repo | What it is |
 | --- | --- |
-| [**SpectrumVisualization**](https://github.com/Johnwikix/SpectrumVisualization) | Real-time audio visualization tool built with **WinUI 3 & Win2D** |
+| [**LightRhymes**](https://github.com/Johnwikix/LightRhymes) | Real-time audio visualization tool built with **WinUI 3 & Win2D** |
 | [**LittleFancyTool**](https://github.com/Johnwikix/LittleFancyTool) | Dev & IT utility suite — serial / Modbus / Socket debugging, encryption, image tools |
 | [**LittleFancyToolAva**](https://github.com/Johnwikix/LittleFancyToolAva) | Cross-platform **Avalonia 12 / .NET 10** rewrite with Fluent Design & Native AOT |
 | [**BassPlayerSharp**](https://github.com/Johnwikix/BassPlayerSharp) | .NET bindings for the **BASS** audio library powering my players |
